@@ -1,1 +1,1 @@
-Welcome to the Sigma wiki!
+![](http://i.imgur.com/ZElHNuq.png)
