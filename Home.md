@@ -8,4 +8,7 @@ Sigma is a Detached Development Environment (DDE). This means that projects buil
 
 - Wrappers around existing build system(s) (CMake)
 - Todo lists
-- Versioning Records
+- Git Integration (and versioning records)
+- Performance monitoring
+- Code/Project visualisation
+- Documentation linking to code runtime
