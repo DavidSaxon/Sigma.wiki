@@ -1,5 +1,4 @@
-[Home](Home)
-
-[Specifications](Specifications)
-
-[Resources](Resources)
+### Table of Contents
+ - [Home](Home)
+ - [Specifications](Specifications)
+ - [Resources](Resources)
