@@ -13,6 +13,6 @@ Sigma is a Detached Development Environment (DDE). This means that projects buil
 - Code/Project visualisation
 - Documentation linking to code runtime
 
-### Relation in the Chaos Suite
+### Relation in the Chaos Suite:
 
 ![](http://i.imgur.com/lVxPxfP.png)
