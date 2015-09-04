@@ -1,5 +1,5 @@
-Home
+[Home](Home)
 
 [Specifications](Specifications)
 
-Resources
+[Resources](Resources)
