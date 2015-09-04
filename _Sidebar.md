@@ -1,5 +1,5 @@
 Home
 
-Specifications
+[Specifications](Specifications)
 
 Resources
