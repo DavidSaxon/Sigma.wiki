@@ -5,6 +5,6 @@
    - [Build System](Build System)
    - [Git Integration](Git Integration)
    - [Tasks](Tasks)
-   - [Runtime Inspection](Runtime Inspection)
+   - [Runtime Access](Runtime Access)
    - [Code Visualisation](Code Visualisation)
  - [Resources](Resources)
