@@ -1,4 +1,10 @@
 ### Table of Contents
  - [Home](Home)
  - [Specifications](Specifications)
+ - [Structure](Structure)
+   - [Build System](Build System)
+   - [Git Integration](Git Integration)
+   - [Tasks](Tasks)
+   - [Runtime Inspection](Runtime Inspection)
+   - [Code Visualisation](Code Visualisation)
  - [Resources](Resources)
