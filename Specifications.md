@@ -3,9 +3,9 @@
  - Wrappers around existing build system(s) (CMake)
  - Git Integration (and versioning records)
  - Tasks
- - Runtime Inspection
+ - Runtime Access
    - Graph timed intervals
-   - Monitor memory usage
+   - Inspect memory usage
    - Modify runtime variables
    - Communicate over socket? (boost asio?)
  - Code/Project visualisation
