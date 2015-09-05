@@ -1,7 +1,7 @@
 ### Components of Sigma:
 
 - Wrappers around existing build system(s) (CMake)
-- Todo lists
+- To do lists
 - Git Integration (and versioning records)
 - Performance monitoring
 - Code/Project visualisation
@@ -9,7 +9,12 @@
 
 ### Requirements:
 
-### Tools:
+ - Inspect and modify program run-time
+    - Monitor timed intervals
+    - inspect memory usage
+    - Modify run-time variables
+
+### Libraries:
 
  - ChaosCore
  - Boost
