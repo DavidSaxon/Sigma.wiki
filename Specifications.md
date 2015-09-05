@@ -6,7 +6,7 @@
  - Runtime Inspection
    - Graph timed intervals
    - Monitor memory usage
-   - Modify run-time variables
+   - Modify runtime variables
    - Communicate over socket? (boost asio?)
  - Code/Project visualisation
  - Hooks for embedding in other software
